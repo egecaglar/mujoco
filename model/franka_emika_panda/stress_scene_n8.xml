@@ -1,0 +1,16 @@
+<mujoco model="panda stress scene (8 objects)">
+  <include file="stress_rig.xml"/>
+
+  <worldbody>
+    <replicate count="2" offset="0.05 0 0">
+      <replicate count="2" offset="0 0.05 0">
+        <replicate count="2" offset="0 0 0.05">
+          <body pos="0.44 -0.025 0.15" childclass="stress_object">
+            <freejoint/>
+            <geom/>
+          </body>
+        </replicate>
+      </replicate>
+    </replicate>
+  </worldbody>
+</mujoco>
